@@ -9,6 +9,7 @@ static final String PASSWORD="Prasi@2007";
 public static void main(String[] args){
 
 try{
+Class.forName("com.mysql.cj.jdbc.Driver");
 Connection con=DriverManager.getConnection(URL,USER,PASSWORD);
 
 System.out.println("Database Connected Successfully\n");
